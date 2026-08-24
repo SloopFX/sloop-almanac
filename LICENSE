@@ -1,0 +1,44 @@
+Sloop Almanac - Dual License
+================================
+
+This repository contains two types of content with different licenses:
+
+1. DATA FILES (CSV files: */licenses-roster.csv, */formats-roster.csv, etc.)
+
+   Licensed under CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)
+
+   You are free to:
+   - Share — copy and redistribute the material in any medium or format
+   - Adapt — remix, transform, and build upon the material for any purpose, even commercially
+
+   Under the following terms:
+   - Attribution — You must give appropriate credit, provide a link to the license,
+     and indicate if changes were made.
+   - ShareAlike — If you remix, transform, or build upon the material, you must
+     distribute your contributions under the same license as the original.
+
+   Full text: https://creativecommons.org/licenses/by-sa/4.0/
+
+2. CODE & SCHEMAS (scripts/, *-schema.json files)
+
+   Licensed under Apache License 2.0
+
+   Copyright 2025 Sloop Contributors
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use these files except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+---
+
+Summary:
+- Data: CC BY-SA 4.0 (attribution + share-alike required for derivatives)
+- Code: Apache-2.0 (enterprise-friendly, includes patent grant)

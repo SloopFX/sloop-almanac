@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "License Entry",
+  "type": "object",
+  "required": ["id", "name", "spdx_id", "url", "category", "license_type"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+$",
+      "description": "Unique identifier (slug), e.g., 'mit', 'apache-2.0'"
+    },
+    "name": {
+      "type": "string",
+      "description": "Short name, e.g., 'MIT', 'Apache-2.0'"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Official full name"
+    },
+    "spdx_id": {
+      "type": "string",
+      "description": "SPDX identifier (or LicenseRef-* for custom)"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Link to official license text"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["permissive", "copyleft", "public-domain", "custom"],
+      "description": "License category"
+    },
+    "license_type": {
+      "type": "string",
+      "enum": ["code", "data", "model", "dual"],
+      "description": "Primary domain: code (software), data (datasets/content), model (ML weights), dual (both code+data)"
+    },
+    "osi_approved": {
+      "type": "boolean",
+      "description": "OSI-approved (Open Source Initiative) - software licenses only"
+    },
+    "cc_approved": {
+      "type": "boolean",
+      "description": "Creative Commons approved - data/content licenses"
+    },
+    "dfsg_compatible": {
+      "type": "boolean",
+      "description": "Debian Free Software Guidelines compatible"
+    },
+    "commercial_ok": {
+      "type": "boolean",
+      "description": "Can be used commercially without restrictions?"
+    },
+    "copyleft": {
+      "type": "boolean",
+      "description": "Requires derivative works to use same/compatible license (share-alike)"
+    }
+  }
+}

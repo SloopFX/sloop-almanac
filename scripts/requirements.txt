@@ -1,0 +1,11 @@
+# Sloop Almanac - Python Dependencies
+
+# Schema validation
+jsonschema>=4.0.0
+
+# Database (for testing and future generation)
+duckdb>=0.9.0
+
+# Future: Generation phase
+# jinja2>=3.1.0
+# pandas>=2.0.0

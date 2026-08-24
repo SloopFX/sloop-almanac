@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Format Entry",
+  "type": "object",
+  "required": ["id", "name", "extension", "spec_url", "creator", "license_id", "primary_use", "security_level", "stable"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Unique identifier (slug), e.g., 'gguf', 'safetensors'"
+    },
+    "name": {
+      "type": "string",
+      "description": "Short display name, e.g., 'GGUF', 'SafeTensors'"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Complete official name"
+    },
+    "extension": {
+      "type": "string",
+      "description": "File extension(s), comma-separated if multiple, e.g., '.gguf' or '.pt,.pth,.bin'"
+    },
+    "spec_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Link to official specification or documentation"
+    },
+    "creator": {
+      "type": "string",
+      "description": "Person or organization who created the format"
+    },
+    "license_id": {
+      "type": "string",
+      "description": "Foreign key: references licenses-roster.csv id field"
+    },
+    "primary_use": {
+      "type": "string",
+      "description": "Main use case (1-2 sentences)"
+    },
+    "key_features": {
+      "type": "string",
+      "description": "Pipe-separated list of notable features, e.g., 'mmap|multi-quant|fast-load'"
+    },
+    "security_level": {
+      "type": "string",
+      "enum": ["safe", "warning", "danger"],
+      "description": "Safety of deserialization: safe (no code exec), warning (some risk), danger (arbitrary code)"
+    },
+    "where_to_get": {
+      "type": "string",
+      "description": "Pipe-separated sources where models in this format are available"
+    },
+    "hosts_serving": {
+      "type": "string",
+      "description": "Pipe-separated host IDs (informal, will formalize in Phase 3)"
+    },
+    "libs_python": {
+      "type": "string",
+      "description": "Semicolon-separated Python libraries that can read/write this format"
+    },
+    "stable": {
+      "type": "boolean",
+      "description": "Is this production-ready and stable?"
+    }
+  }
+}

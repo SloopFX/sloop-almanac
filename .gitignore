@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# DuckDB (generated)
+*.duckdb
+*.duckdb.wal
+
+# Generated files (Phase 2+)
+docs/
+db/*.json
+
+# Logs (development notes, can delete)
+logs/DAY*.md
+logs/README-*.md
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+.*.swp
+
+# Backup files
+*~
+*.bak
